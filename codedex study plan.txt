@@ -1,0 +1,278 @@
+Python Beginner
+→ Intermediate Python
+→ Command Line
+→ Git & GitHub
+→ NumPy
+→ Pandas
+→ Matplotlib
+→ SQL
+→ Machine Learning
+→ HTML / CSS / JavaScript
+→ 完整作品集项目
+
+
+我的 Codedex 编程学习路线
+
+我的目标不是单纯刷完课程，而是通过 Codedex 建立一条清晰的编程成长路线。我的长期方向是 AI / Data Science，所以我的学习主线应该是 Python 和数据分析，Web Development 作为后期展示项目和作品集的辅助技能。
+
+最终路线：
+
+1. Python Beginner
+2. Intermediate Python
+3. Command Line
+4. Git & GitHub
+5. NumPy
+6. Pandas
+7. Matplotlib
+8. SQL
+9. Machine Learning 入门
+10. HTML + CSS + JavaScript
+11. 完整作品集项目
+
+第一阶段：Python Beginner
+
+目标：
+先打好 Python 基础，能自己写简单程序。
+
+需要掌握：
+print
+input
+变量
+if / elif / else
+for loop
+while loop
+list
+function
+random
+
+练习项目：
+1. 猜数字游戏
+2. 成绩判断系统
+3. 简单购物清单
+
+进入下一阶段的标准：
+不看答案，能自己写出 if、for、while、function 相关的小程序。
+
+第二阶段：Intermediate Python
+
+目标：
+从“会写一点 Python”变成“能写小项目”。
+
+需要掌握：
+dictionary
+tuple
+set
+file reading / writing
+error handling
+modules
+APIs
+OOP 基础
+unit testing
+
+练习项目：
+1. 英语单词本
+2. 简单记账系统
+3. 基金收益记录器
+
+为什么重要：
+Intermediate Python 是 Python Beginner 和 Data Science 之间的桥梁。如果跳过这一步，后面学 NumPy、Pandas、AI 时，可能能看懂代码，但自己做项目会很困难。
+
+第三阶段：Command Line + Git & GitHub
+
+目标：
+学会管理自己的代码和项目。
+
+需要掌握：
+cd
+ls / dir
+mkdir
+python file.py
+git status
+git add
+git commit
+git push
+README.md
+
+练习任务：
+1. 在 VS Code 写 Python 小项目
+2. 用 Git 保存版本
+3. 上传到 GitHub
+4. 给每个项目写 README.md
+
+为什么重要：
+GitHub 是未来展示作品集的地方。以后找实习、做项目、展示学习成果，都需要 GitHub。
+
+第四阶段：NumPy
+
+目标：
+进入数据计算和 Data Science 的基础阶段。
+
+需要掌握：
+array
+shape
+indexing
+basic operations
+mean
+max
+min
+simple calculation
+
+为什么重要：
+NumPy 是数据分析、机器学习和 AI 的基础工具。它可以用来处理大量数字、数组和矩阵计算。
+
+学习顺序：
+Python Beginner 和 Intermediate Python 学完之后，再学 NumPy。不要太早学，否则容易只会复制代码，不知道为什么这样写。
+
+第五阶段：Pandas
+
+目标：
+学会处理真实表格数据。
+
+需要掌握：
+DataFrame
+CSV
+filter
+sort
+groupby
+missing data
+data cleaning
+
+练习项目：
+1. 个人消费数据分析
+2. 学习时间统计
+3. 基金收益数据分析
+
+为什么重要：
+Pandas 是实际数据分析最常用的工具。以后分析股票、基金、消费记录、学习记录，都需要 Pandas。
+
+第六阶段：Matplotlib
+
+目标：
+学会把数据变成图表。
+
+需要掌握：
+line chart
+bar chart
+scatter plot
+basic data visualization
+
+练习项目：
+1. 股票价格趋势图
+2. 基金收益变化图
+3. 每月消费柱状图
+
+为什么重要：
+数据分析不只是算数字，还要能把结果展示出来。Matplotlib 可以帮助我把数据做成图表，方便理解和展示。
+
+第七阶段：SQL
+
+目标：
+学会从数据库中查询数据。
+
+需要掌握：
+SELECT
+WHERE
+ORDER BY
+GROUP BY
+JOIN
+basic database logic
+
+为什么重要：
+真实公司里的数据通常不是直接给 CSV，而是在数据库里。SQL 是数据分析和后端开发都很重要的技能。
+
+第八阶段：Machine Learning 入门
+
+目标：
+正式进入 AI / 机器学习基础。
+
+需要掌握：
+supervised learning
+regression
+classification
+clustering
+train/test split
+model evaluation
+
+学习前提：
+必须先掌握 Python、NumPy、Pandas、Matplotlib。
+
+为什么不能太早学：
+如果没有数据处理基础，机器学习只会变成复制代码。真正的 AI 学习要先会清洗数据、分析数据和画图。
+
+第九阶段：Web Development
+
+目标：
+用网页展示自己的 Python / Data Science 项目。
+
+需要掌握：
+HTML
+CSS
+JavaScript
+
+练习项目：
+1. 个人作品集网站
+2. 数据分析项目展示页面
+3. AI Fund Watcher 项目介绍页面
+
+为什么 Web 不是第一主线：
+我的主要方向是 AI / Data Science，所以 Web 不是最开始的重点。Web 对我来说主要是用来展示项目和作品集。
+
+最终项目：AI Fund Watcher Lite
+
+项目目标：
+做一个简单的基金 / 股票收益记录和分析工具。
+
+功能：
+1. 手动输入基金或股票名称
+2. 手动输入买入金额
+3. 用 CSV 保存每日收益
+4. 用 Pandas 分析收益变化
+5. 用 Matplotlib 画趋势图
+6. 用 HTML/CSS 做一个展示页面
+7. 上传到 GitHub
+
+这个项目可以证明我掌握了：
+Python
+GitHub
+NumPy
+Pandas
+Matplotlib
+基础金融分析
+Web 展示
+
+我的学习原则：
+
+1. 不要只刷 Codedex，要自己在 VS Code 重新写一遍。
+2. 每学一个知识点，都要做一个小练习。
+3. 每完成一个小项目，都要上传到 GitHub。
+4. 不要太早学 AI，先打好 Python 和数据分析基础。
+5. 不要把 Web Development 当主线，它是后期展示项目的工具。
+6. 学习顺序比学习速度更重要。
+7. 真正的目标不是通关课程，而是能自己做项目。
+
+最终总结：
+
+Python Beginner 是地基。
+Intermediate Python 是骨架。
+Command Line 和 GitHub 是工具。
+NumPy 是数据计算。
+Pandas 是真实数据分析。
+Matplotlib 是数据展示。
+SQL 是数据查询。
+Machine Learning 是 AI 入门。
+Web Development 是作品展示。
+GitHub 是作品集。
+
+所以我的最佳路线是：
+
+Python Beginner
+→ Intermediate Python
+→ Command Line
+→ Git & GitHub
+→ NumPy
+→ Pandas
+→ Matplotlib
+→ SQL
+→ Machine Learning
+→ HTML / CSS / JavaScript
+→ 完整作品集项目
